@@ -1,0 +1,18 @@
+Q1 – É comum em JavaScript os desenvolvedores usarem constantes para representar objetos e listas. 
+Veja o exemplo abaixo.
+const pessoa = {
+    nome: 'Manoel',
+    idade: 65
+}
+console.log(pessoa.nome, pessoa.idade)
+
+pessoa.nome = 'Anderson',
+pessoa.idade = 35
+console.log(pessoa.nome, pessoa.idade)
+
+Por que é possível alterar o nome e a idade do objeto pessoa mesmo ele tendo sido declarado como 
+uma constante? (responda em um .txt)
+
+-> Resposta:
+O nome e a idade do objeto pode ser alterado devido ao fato de que ele não foi marcado como campo privado. 
+Para que isso seja realizado e apenas a própria classe possa alterar seus dados, é importante adcionar '#' antes de 'nome' e 'idade'
